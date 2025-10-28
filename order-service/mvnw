@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+MVN=./mvnw
+if command -v mvn >/dev/null 2>&1; then
+  mvn "$@"
+else
+  echo "Apache Maven not found in PATH. Please install Maven or use mvnw wrapper if present."
+  exit 1
+fi

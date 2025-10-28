@@ -1,0 +1,10 @@
+Run order (separate terminals):
+1) cd eureka-server && mvn spring-boot:run
+2) cd user-service && mvn spring-boot:run
+3) cd order-service && mvn spring-boot:run
+4) cd api-gateway && mvn spring-boot:run
+
+Test:
+- http://localhost:8080/user-service/users
+- http://localhost:8080/order-service/orders
+Eureka: http://localhost:8761
